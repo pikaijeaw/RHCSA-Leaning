@@ -20,6 +20,33 @@
 | คะแนนผ่าน | 210 / 300 (70%) |
 | เวอร์ชันที่สอบ | **RHEL 10** |
 | อายุใบรับรอง | 3 ปี |
+| ตำแหน่งในสายใบรับรอง | **Level 2** จาก 5 ระดับ (ตามโครงสร้างใหม่ที่ประกาศ 11 พ.ค. 2026 ดูหัวข้อ 1.1) |
+
+### 1.1 อัปเดตล่าสุด (ตรวจเมื่อ ธ.ค. 2026)
+
+**พฤษภาคม 2026: Red Hat ปรับโครงสร้างใบรับรองทั้งหมดใหม่**
+
+| ระดับ | ใบรับรอง |
+|---|---|
+| Level 1 | Red Hat Certified Technologist (ระดับเริ่มต้น ไม่บังคับ) |
+| **Level 2** | **RHCSA** (สาย admin) / RHCD (สาย developer) |
+| Level 3 | RHCE |
+| Level 4 | Red Hat Certified Specialist |
+| Level 5 | RHCA |
+
+- แบ่งเป็น 5 สาย (track): **Enterprise Linux, Ansible, OpenShift, Cloud-native applications และ AI**
+- **EX200 (RHCSA) เป็นข้อสอบพื้นฐานของทั้งสาย Enterprise Linux และสาย Ansible** ถ้าจะต่อ RHCE สายไหนก็ต้องผ่าน RHCSA ก่อน
+- RHCA ต้องสะสมใบรับรองภายในสายเดียวกัน
+- ใบรับรองที่สอบได้ก่อนหน้านี้ยังใช้ได้ตามเดิม
+
+**สิ่งที่ไม่เปลี่ยน** (ตาม FAQ ของ Red Hat ที่แหล่งข้อมูลหลายแห่งอ้างถึง): **เนื้อหาข้อสอบ, objectives, คอร์สที่แนะนำ, ราคา และรูปแบบการคุมสอบไม่เปลี่ยน** คู่มือนี้จึงยังใช้เตรียมสอบได้ตามเดิม
+
+**รายละเอียดอื่นที่ยังรอยืนยันจากหน้า objectives:**
+- ไม่มีหมวด containers ใน objectives ปัจจุบัน (สอดคล้องกับที่คู่มือนี้ย้ายบท 09 ไปเป็นบทเสริมแล้ว)
+- มีคู่มือเตรียมสอบรายงานว่าโจทย์เกี่ยวกับ AppStream module ถูกถอดออกแล้ว ซึ่งคู่มือนี้ไม่ได้สอนเรื่อง module อยู่แล้ว
+- รหัสข้อสอบของ RHCE แต่ละสายหลังปรับโครงสร้าง แหล่งข้อมูลยังระบุไม่ตรงกัน ให้ตรวจที่หน้าของ Red Hat ก่อนวางแผนสอบต่อ
+
+ที่มา: [ประกาศของ Red Hat (11 พ.ค. 2026)](https://www.redhat.com/en/blog/validate-targeted-expertise-major-updates-red-hat-certification)
 
 ### สิ่งที่ต้องรู้เกี่ยวกับห้องสอบ
 1. **ไม่มีอินเทอร์เน็ต** ใช้ได้แค่ `man`, `--help` และ `/usr/share/doc` ดังนั้นต้องฝึกหาคำตอบจาก man page ให้คล่อง
@@ -107,3 +134,4 @@
 - Exam objectives อย่างเป็นทางการ: https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam
 - RHEL Documentation: https://docs.redhat.com/
 - Red Hat Developer Subscription (ใช้ RHEL ฟรีสำหรับฝึก): https://developers.redhat.com/
+- ประกาศปรับโครงสร้างใบรับรอง (พ.ค. 2026): https://www.redhat.com/en/blog/validate-targeted-expertise-major-updates-red-hat-certification
